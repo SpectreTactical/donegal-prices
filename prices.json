@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "feed": "donegal-prices",
- "generated_at": "2026-12-04T05:05:28Z",
+ "generated_at": "2026-12-04T18:32:23Z",
  "note": "Weekly weaner calf benchmark prices for the Donegal Farm Herd Tracker. Figures are reproduced for private family use with attribution to their publishers (RPO and AMT). National/regional auction averages – not a valuation of any animal.",
  "sources": [
   {
@@ -12,13 +12,13 @@
    "attribution": "Source: Red Meat Producers’ Organisation (RPO), rpo.co.za – weekly Absa carcass / weaner price table. Reproduced for private family use with attribution.",
    "status": "ok",
    "error": null,
-   "checked_at": "2026-12-04T05:05:28Z",
-   "last_success": "2026-12-04T05:05:28Z",
+   "checked_at": "2026-12-04T18:32:23Z",
+   "last_success": "2026-12-04T18:32:23Z",
    "latest": {
-    "date": "2026-11-27",
-    "week_ending": "2026-11-20",
-    "value": 47.67,
-    "previous": 48.5
+    "date": "2026-12-04",
+    "week_ending": "2026-11-27",
+    "value": 47.85,
+    "previous": 47.67
    },
    "history": [
     {
@@ -1165,6 +1165,11 @@
      "date": "2026-11-27",
      "week_ending": "2026-11-20",
      "value": 47.67
+    },
+    {
+     "date": "2026-12-04",
+     "week_ending": "2026-11-27",
+     "value": 47.85
     }
    ]
   },
@@ -1177,8 +1182,8 @@
    "attribution": "Source: AMT – amtrends.co.za market prices and AMT Weekly Livestock Report. Reproduced for private family use with attribution.",
    "status": "ok",
    "error": null,
-   "checked_at": "2026-12-04T05:05:28Z",
-   "last_success": "2026-12-04T05:05:28Z",
+   "checked_at": "2026-12-04T18:32:23Z",
+   "last_success": "2026-12-04T18:32:23Z",
    "latest": {
     "date": "2026-11-27",
     "week_ending": null,
